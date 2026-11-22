@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Ren'Py 7
+GenericName=Ren'Py 7 Visual Novel Engine
+Comment=Visual novel engine and SDK (Ren'Py 7 / Python 2.7 legacy branch)
+Icon=renpy7
+Exec=renpy7 %F
+Terminal=false
+StartupWMClass=renpy
+Categories=Game;AdventureGame;Development;

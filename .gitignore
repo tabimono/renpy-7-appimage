@@ -1,0 +1,12 @@
+dist/
+AppDir/AppRun*
+AppDir/.DirIcon
+AppDir/.env
+AppDir/bin/
+AppDir/dash
+AppDir/etc/
+AppDir/lib/
+AppDir/share/
+AppDir/shared/
+AppDir/sharun
+AppDir/*.png
